@@ -1,0 +1,39 @@
+.footer {
+  background-color: #1c1c1c;
+  color: white;
+  height: 200px;
+}
+
+.footer h2 {
+  text-align: center;
+}
+
+.input-flex {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 10px 15px;
+  height: 30px;
+}
+
+.list-2 ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.input-flex button {
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #333333;
+  color: white;
+}
+
+button {
+  cursor: pointer;
+  background-color: gray;
+  color: white;
+}

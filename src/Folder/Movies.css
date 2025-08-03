@@ -1,0 +1,12 @@
+.main-list{
+    background-color: black;
+}
+
+.main-list h5{
+    color: #CA7F0E;
+}
+.trailer-list{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}

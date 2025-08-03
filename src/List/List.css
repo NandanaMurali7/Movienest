@@ -1,0 +1,11 @@
+.nav-sec ul {
+  display: flex;
+  list-style-type: none;
+  justify-content: center;
+  gap: 50px;
+  color: white;
+  cursor: pointer;
+}
+.head h3 {
+  text-align: center;
+}
